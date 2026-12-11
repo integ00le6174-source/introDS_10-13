@@ -1,15 +1,25 @@
-# See docs at: https://mystmd.org/guide/frontmatter
 version: 1
 project:
   id: fd037ec7-fcf1-4553-8f74-8d62ccb67961
-  # title:
-  # description:
-  # keywords: []
-  # authors: []
+  title: データサイエンス入門 第10〜13回
+  description: 大学での学びと生成AIをめぐるグループ討議、判断記録を用いた実験計画。
   github: https://github.com/integ00le6174-source/introDS_10-13
-  # To autogenerate a Table of Contents, run "myst init --write-toc"
+  settings:
+    parser:
+      strikethrough: true
+  toc:
+    - file: docs/index.md
+    - title: 大学での学びと生成AI
+      children:
+        - file: docs/def.md
+        - file: docs/university-learning.md
+        - file: docs/experience.md
+        - file: docs/ai-and-diversity.md
+    - title: 判断記録と予測精度
+      children:
+        - file: docs/research-questions.md
+        - file: docs/prediction-study.md
 site:
   template: book-theme
-  # options:
-  #   favicon: favicon.ico
-  #   logo: site_logo.png
+  options:
+    favicon: docs/favicon.ico
