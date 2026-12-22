@@ -18,8 +18,9 @@ project:
     - title: 判断記録と予測精度
       children:
         - file: docs/research-questions.md
-        - file: docs/meeting-2026-12-22.md
+        - file: docs/研究②_12月22日_多様性を問い直す_100分進行表.md
         - file: docs/prediction-study.md
+        - file: docs/研究②_同じ答え、違う人間_研究案.md
 site:
   template: book-theme
   options:
