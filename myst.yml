@@ -9,18 +9,21 @@ project:
       strikethrough: true
   toc:
     - file: docs/index.md
-    - title: 大学での学びと生成AI
+    - title: お題①
       children:
         - file: docs/def.md
         - file: docs/university-learning.md
         - file: docs/experience.md
-        - file: docs/ai-and-diversity.md
+        - file: docs/references-1.md
+          title: 研究①の報告と参考文献
     - title: お題②
       children:
+        - file: docs/ai-and-diversity.md
         - file: docs/research-questions.md
         - file: docs/研究②_12月22日_多様性を問い直す_100分進行表.md
         - file: docs/prediction-study.md
-        - file: docs/研究②_同じ答え違う人間_研究案.md
+        - file: docs/same-answer-different-people.md
+        - file: docs/references-2.md
 site:
   template: book-theme
   options:
