@@ -15,7 +15,7 @@ project:
         - file: docs/university-learning.md
         - file: docs/experience.md
         - file: docs/ai-and-diversity.md
-    - title: 判断記録と予測精度
+    - title: お題②
       children:
         - file: docs/research-questions.md
         - file: docs/研究②_12月22日_多様性を問い直す_100分進行表.md
