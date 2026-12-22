@@ -19,6 +19,7 @@ project:
       children:
         - file: docs/research-questions.md
         - file: docs/prediction-study.md
+    - file: docs/meeting-2026-12-22.md
 site:
   template: book-theme
   options:
